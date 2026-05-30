@@ -1,0 +1,9 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
